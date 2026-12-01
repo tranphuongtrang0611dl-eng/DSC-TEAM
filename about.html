@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hồ sơ - Trần Phương Trang</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, sans-serif; }
+    body {
+      min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      background: #f4f6f9; padding: 1.5rem;
+    }
+    .card {
+      background: #fff; display: flex; align-items: center; gap: 2rem;
+      width: 100%; max-width: 700px; padding: 2rem;
+      border-radius: 8px; border: 1px solid #e5e9f0;
+      box-shadow: 0 8px 24px -8px rgba(13, 19, 41, 0.15);
+    }
+    /* Ảnh đại diện */
+    .avatar {
+      flex: 0 0 150px; height: 150px; border-radius: 50%; overflow: hidden;
+      border: 3px solid #e86332; box-shadow: 0 4px 12px rgba(13, 19, 41, 0.2);
+      background: #0d1329; display: flex; align-items: center; justify-content: center;
+    }
+    .avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .avatar span { color: #e86332; font-size: 2rem; font-weight: 800; }
+    
+    /* Thông tin */
+    .info { flex: 1; }
+    .name { font-size: 1.8rem; font-weight: 800; color: #0d1329; margin-bottom: 0.2rem; }
+    .role { font-size: 0.85rem; font-weight: 700; color: #e86332; text-transform: uppercase; margin-bottom: 0.8rem; letter-spacing: 1px; }
+    .bio { font-size: 0.95rem; line-height: 1.6; color: #5b6475; text-align: justify; }
+
+    @media (max-width: 600px) {
+      .card { flex-direction: column; text-align: center; gap: 1.2rem; padding: 1.5rem; }
+      .avatar { flex: 0 0 120px; height: 120px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="avatar">
+      <img 
+        src="./public/images/phtrang.jpg" 
+        alt="Trần Phương Trang" 
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+      >
+      <span style="display:none;">TPT</span>
+    </div>
+
+    <div class="info">
+      <div class="name">Trần Phương Trang</div>
+      <div class="role">Team Leader</div>
+      <div class="bio">
+        Sinh viên năm nhất ngành ATTT. Trong quá trình học em đang xây dựng nền tảng lập trình C++/ Python và tìm hiểu về rà soát lỗ hổng, phân tích mã độc và phòng thủ hệ thống để tìm ra vị trí phù hợp. Mục tiêu của em trong thời gian tới là tích cực tham gia nghiên cứu khoa học và lập team chinh chiến các giải CTF.
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
