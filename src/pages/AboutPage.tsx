@@ -1,4 +1,4 @@
-import { ThanhIntroduction } from '../components/about/ThanhIntroduction';
+import { TrangIntroduction } from '../components/about/TrangIntroduction';
 
 export function AboutPage() {
   return (
@@ -16,7 +16,7 @@ export function AboutPage() {
           </p>
         </div>
       </section>
-      <ThanhIntroduction />
+      <TrangIntroduction />
     </>
   );
 }
