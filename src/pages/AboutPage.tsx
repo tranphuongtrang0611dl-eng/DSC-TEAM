@@ -1,4 +1,4 @@
-import { SuongIntroduction } from '../components/about/SuongIntroduction';
+import { TuIntroduction } from '../components/about/TuIntroduction';
 
 export function AboutPage() {
   return (
@@ -16,7 +16,7 @@ export function AboutPage() {
           </p>
         </div>
       </section>
-      <SuongIntroduction />
+      <TuIntroduction />
     </>
   );
 }
