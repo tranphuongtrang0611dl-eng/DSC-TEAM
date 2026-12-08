@@ -1,4 +1,5 @@
-import { TuIntroduction } from '../components/about/TuIntroduction';
+
+import { VyIntroduction } from '../components/about/VyIntroduction';
 
 export function AboutPage() {
   return (
@@ -16,7 +17,8 @@ export function AboutPage() {
           </p>
         </div>
       </section>
-      <TuIntroduction />
+
+      <VyIntroduction />
     </>
   );
 }
