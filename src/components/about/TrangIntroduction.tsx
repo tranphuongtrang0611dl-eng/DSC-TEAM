@@ -1,4 +1,4 @@
-import { ArrowUpRight, BookOpen, Flag, Github, Terminal } from 'lucide-react';
+import { ArrowUpRight, Feather , Github, Headphones,  Waves } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 
 const professionalInterests = [
@@ -9,9 +9,9 @@ const professionalInterests = [
 ];
 
 const personalInterests = [
-  { label: 'CTF Challenges', icon: Flag },
-  { label: 'Scientific Research', icon: BookOpen },
-  { label: 'Web & Security Labs', icon: Terminal },
+  { label: 'Music', icon: Headphones },
+  { label: 'Badminton', icon: Feather },
+  { label: 'Swimming', icon: Waves },
 ];
 
 export function TrangIntroduction() {
@@ -165,13 +165,13 @@ export function TrangIntroduction() {
                   aria-hidden="true"
                   className="relative h-2 w-2 rounded-full border-[1.5px] border-ink bg-surface-light"
                 />
-                <span className="text-ink">Always exploring.</span>
+                <span className="text-ink">Always learning.</span>
                 <span
                   aria-hidden="true"
                   className="relative h-2 w-2 rounded-full bg-accent-primary"
                 />
                 <span className="text-[color:color-mix(in_srgb,var(--color-accent-secondary)_95%,var(--color-ink))]">
-                  Always securing.
+                  Always building.
                 </span>
               </p>
               <a
