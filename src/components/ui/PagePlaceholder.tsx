@@ -7,8 +7,9 @@ interface PagePlaceholderProps {
   eyebrow: string;
   title: string;
   subtitle?: string;
-  description: string;
+  description?: string;
   icon?: ReactNode;
+  children?: ReactNode; // Thêm prop children
 }
 
 export function PagePlaceholder({
@@ -17,12 +18,13 @@ export function PagePlaceholder({
   subtitle = 'HCM-UTE DSC 2026 · fastlearning',
   description,
   icon,
+  children,
 }: PagePlaceholderProps) {
   const prefersReducedMotion = useReducedMotion();
 
   return (
     <>
-      {/* Page-specific mini-hero (32-40vh) */}
+      {/* Page-specific mini-hero (Header xanh đậm) */}
       <section className="flex min-h-[34vh] items-end bg-bg-deep pt-14 pb-10 text-text-primary sm:min-h-[36vh] sm:pb-12">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -46,7 +48,7 @@ export function PagePlaceholder({
         </div>
       </section>
 
-      {/* Light coming soon content block */}
+      {/* Vùng chứa nội dung (Form hoặc Coming soon) */}
       <section className="bg-surface-light py-16 text-ink sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -57,30 +59,39 @@ export function PagePlaceholder({
             transition={{ duration: 0.4, delay: 0.06, ease: 'easeOut' }}
             className="max-w-3xl border border-border-light bg-surface-light-muted px-6 py-10 sm:px-12 sm:py-14"
           >
-            <div className="mb-6 flex h-12 w-12 items-center justify-center bg-ink text-accent-primary">
-              {icon ?? <GitBranch size={24} aria-hidden="true" />}
-            </div>
-
-            <p className="font-mono text-lg font-semibold text-ink">
-              Coming soon...
-            </p>
-
-            <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-base">
-              {description}
-            </p>
-
-            <div className="mt-8">
-              <Link
-                to="/"
-                className="inline-flex items-center gap-2 bg-ink px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-primary"
-              >
-                <ArrowLeft size={16} aria-hidden="true" />
-                <span>Back to Home</span>
-              </Link>
-            </div>
+            {children ? (
+              // Nếu có children (Form), hiển thị form
+              children
+            ) : (
+              // Nếu không có children, hiển thị Coming soon mặc định
+              <>
+                <div className="mb-6 flex h-12 w-12 items-center justify-center bg-ink text-accent-primary">
+                  {icon ?? <GitBranch size={24} aria-hidden="true" />}
+                </div>
+                <p className="font-mono text-lg font-semibold text-ink">
+                  Coming soon...
+                </p>
+                <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-base">
+                  {description}
+                </p>
+                <div className="mt-8">
+                  <Link
+                    to="/"
+                    className="inline-flex items-center gap-2 bg-ink px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-primary"
+                  >
+                    <ArrowLeft size={16} aria-hidden="true" />
+                    <span>Back to Home</span>
+                  </Link>
+                </div>
+              </>
+            )}
           </motion.div>
         </div>
       </section>
     </>
   );
 }
+
+
+
+
