@@ -18,15 +18,11 @@ export function ContactPage() {
   return (
     <PagePlaceholder
       eyebrow="02 / Contact"
-      title="Contact"
+      title="Liên hệ"
       subtitle="HCM-UTE DSC 2026 · Connect with the team"
     >
-      {/* Nội dung Form (Đã căn giữa bằng mx-auto) */}
       <div className="mx-auto max-w-xl">
-        <h2 className="font-display text-2xl font-bold text-ink">
-          Gửi tin nhắn
-        </h2>
-        <p className="mt-2 font-mono text-sm text-ink-muted">
+        <p className="font-mono text-sm text-ink-muted">
           Điền thông tin bên dưới, team fastlearning sẽ phản hồi bạn sớm nhất.
         </p>
 
@@ -56,14 +52,14 @@ export function ContactPage() {
             >
               Nội dung
             </label>
-            <textarea
+            <input
               id="contact-message"
+              type="text"
               required
-              rows={5}
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               placeholder="Nhập nội dung liên hệ..."
-              className="w-full resize-y rounded-sm border border-border-light bg-surface-light px-4 py-3 font-mono text-sm text-ink outline-none transition-colors focus:border-accent-primary"
+              className="w-full rounded-sm border border-border-light bg-surface-light px-4 py-3 font-mono text-sm text-ink outline-none transition-colors focus:border-accent-primary"
             />
           </div>
 
@@ -85,4 +81,3 @@ export function ContactPage() {
     </PagePlaceholder>
   );
 }
-
